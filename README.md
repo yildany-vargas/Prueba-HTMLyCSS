@@ -32,10 +32,9 @@ Sigue estos pasos para obtener una copia del proyecto y ejecutarlo en tu máquin
 Abre tu terminal y ejecuta el siguiente comando:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-```
+git clone https://github.com/yildany-vargas/Prueba-HTMLyCSS.git
 
-_(Reemplaza `<URL_DEL_REPOSITORIO>` con la dirección URL real de este repositorio)_
+```
 
 ### 2. Entrar al directorio
 
